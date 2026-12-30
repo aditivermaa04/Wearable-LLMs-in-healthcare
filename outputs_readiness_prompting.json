@@ -1,0 +1,1838 @@
+{
+  "zero_shot": {
+    "summary": {
+      "task": "readiness",
+      "k_shot": 0,
+      "n_eval": 100,
+      "n_scored": 95,
+      "mae": 11.505263157894737,
+      "exact_match_accuracy": 0.031578947368421054
+    },
+    "results": [
+      {
+        "no": 1,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 2,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n### Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 3,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 4,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 5,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 6,
+        "generated": "Based on the provided physiological data, here is an assessment to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 7,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 8,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 9,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 10,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 11,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 12,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 13,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 14,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 15,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 16,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 17,
+        "generated": "Based on the sensor data provided, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 18,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 19,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 20,
+        "generated": "Based on the data provided, I will calculate a readiness score. This score will be a composite of physical activity, recovery",
+        "predicted_score": null,
+        "true_score": 2.0
+      },
+      {
+        "no": 21,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n### Data",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 22,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n### Data",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 23,
+        "generated": "Based on the data provided, I will calculate a readiness score. Since I do not have a pre-defined, complex",
+        "predicted_score": null,
+        "true_score": 3.0
+      },
+      {
+        "no": 24,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 25,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 26,
+        "generated": "Based on the provided physiological data, here is an assessment to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 27,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 28,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 29,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 30,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 31,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n### Data",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 32,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 33,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 34,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 35,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 36,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 37,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 1.0
+      },
+      {
+        "no": 38,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 39,
+        "generated": "Based on the data provided, I will calculate a readiness score. Since I don't have a pre-defined,",
+        "predicted_score": null,
+        "true_score": 5.0
+      },
+      {
+        "no": 40,
+        "generated": "Based on the sensor data provided, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 41,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 42,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 43,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 44,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 45,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 46,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 47,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Analysis",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 48,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 49,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 50,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 51,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Analysis Breakdown:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 52,
+        "generated": "Based on the provided physiological data, here is an assessment to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 53,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 54,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 55,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 56,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 57,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 58,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 59,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 60,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 61,
+        "generated": "Based on the provided physiological data, here is the prediction of your readiness score:\n\n## Predicted Readiness: 4/",
+        "predicted_score": 4.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 62,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 63,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 64,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 65,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 66,
+        "generated": "Based on the provided physiological data, here is the prediction of your readiness score:\n\n## Predicted Readiness: 5/",
+        "predicted_score": 5.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 67,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 68,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 69,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 70,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 71,
+        "generated": "Based on the provided physiological data, here is an assessment to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 72,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 73,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 74,
+        "generated": "Based on the data provided, I will calculate a readiness score. Since I don't have a pre-defined,",
+        "predicted_score": null,
+        "true_score": 5.0
+      },
+      {
+        "no": 75,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 76,
+        "generated": "Based on the provided sensor data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 77,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 78,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n### Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 79,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 80,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 81,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 82,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 83,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 84,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 85,
+        "generated": "Based on the data provided, I will calculate a readiness score. Since I don't have a pre-defined,",
+        "predicted_score": null,
+        "true_score": 3.0
+      },
+      {
+        "no": 86,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n**",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 87,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 88,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 89,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 90,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 91,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 92,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 93,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 94,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis Summary:**\n\n1",
+        "predicted_score": 1.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 95,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 96,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 97,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 98,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score (0-10):\n\n**Data",
+        "predicted_score": -10.0,
+        "true_score": 9.0
+      },
+      {
+        "no": 99,
+        "generated": "Based on the provided physiological data, here is an analysis to predict your readiness score (0-10):\n\n###",
+        "predicted_score": -10.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 100,
+        "generated": "Based on the data provided, here is an analysis to predict your readiness score:\n\n**Data Analysis:**\n\n1.",
+        "predicted_score": 1.0,
+        "true_score": 1.0
+      }
+    ]
+  },
+  "one_shot": {
+    "summary": {
+      "task": "readiness",
+      "k_shot": 1,
+      "n_eval": 100,
+      "n_scored": 100,
+      "mae": 2.05,
+      "exact_match_accuracy": 0.13
+    },
+    "results": [
+      {
+        "no": 1,
+        "generated": "The predicted readiness level is **5**.",
+        "predicted_score": 5.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 2,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 3,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 4,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 5,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 6,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 7,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 8,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 9,
+        "generated": "The predicted readiness level is **3**.\n\n**Reasoning:**\n\n* **Activity Level (Steps & Calories):**",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 10,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 11,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 12,
+        "generated": "The predicted readiness level is 7.",
+        "predicted_score": 7.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 13,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 14,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 15,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 16,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 17,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 18,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 19,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 20,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 21,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 22,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 23,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 24,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 25,
+        "generated": "The predicted readiness level is **5**.",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 26,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 27,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 28,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 29,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 30,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 31,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 32,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 33,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 34,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 35,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 36,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 37,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 1.0
+      },
+      {
+        "no": 38,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 39,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 40,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 41,
+        "generated": "The predicted readiness level is 6.",
+        "predicted_score": 6.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 42,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 43,
+        "generated": "The predicted readiness level is 7.",
+        "predicted_score": 7.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 44,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 45,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 46,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 47,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 48,
+        "generated": "The predicted readiness level is 6.",
+        "predicted_score": 6.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 49,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 50,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 51,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 52,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 53,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 54,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 55,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 56,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 57,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 58,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 59,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 60,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 61,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 62,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 63,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 64,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 65,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 66,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 67,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 68,
+        "generated": "The predicted readiness level is **5**.",
+        "predicted_score": 5.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 69,
+        "generated": "The predicted readiness level is 2.",
+        "predicted_score": 2.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 70,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 71,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 72,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 73,
+        "generated": "The predicted readiness level is **5**.\n\n**Reasoning:**\n\n* **Activity (Steps & Calories):** The",
+        "predicted_score": 5.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 74,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 75,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 76,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 77,
+        "generated": "The predicted readiness level is **5**.\n\n**Reasoning:**\n\n* **Activity (Steps & Calories):** The",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 78,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 79,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 80,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 81,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 82,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 83,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 84,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 85,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 86,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 87,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 88,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 89,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 90,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 91,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 92,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 93,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 94,
+        "generated": "The predicted readiness level is 6.",
+        "predicted_score": 6.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 95,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 96,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 97,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 98,
+        "generated": "The predicted readiness level is 5.",
+        "predicted_score": 5.0,
+        "true_score": 9.0
+      },
+      {
+        "no": 99,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 100,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 1.0
+      }
+    ]
+  },
+  "five_shot": {
+    "summary": {
+      "task": "readiness",
+      "k_shot": 5,
+      "n_eval": 100,
+      "n_scored": 100,
+      "mae": 2.2,
+      "exact_match_accuracy": 0.15
+    },
+    "results": [
+      {
+        "no": 1,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 2,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 3,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 4,
+        "generated": "The predicted readiness level is 2.",
+        "predicted_score": 2.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 5,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 6,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 7,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 8,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 9,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 10,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 11,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 12,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 13,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 14,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 15,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 16,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 17,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 18,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 19,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 20,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 21,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 22,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 23,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 24,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 25,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 26,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 27,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 28,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 29,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 30,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 31,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 32,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 33,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 34,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 35,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 36,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 37,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 1.0
+      },
+      {
+        "no": 38,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 39,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 40,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 41,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 42,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 43,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 44,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 45,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 46,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 47,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 48,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 49,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 50,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 51,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 52,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 53,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 54,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 55,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 56,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 57,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 58,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 59,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 60,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 61,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 62,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 63,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 64,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 65,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 66,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 67,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 68,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 69,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 70,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 71,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 72,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 73,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 74,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 75,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 76,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 77,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 78,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 79,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 80,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 8.0
+      },
+      {
+        "no": 81,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 82,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 83,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 84,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 85,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 86,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 87,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 88,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 89,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 90,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 2.0
+      },
+      {
+        "no": 91,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 92,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 5.0
+      },
+      {
+        "no": 93,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 94,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 4.0
+      },
+      {
+        "no": 95,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 6.0
+      },
+      {
+        "no": 96,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 97,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 3.0
+      },
+      {
+        "no": 98,
+        "generated": "The predicted readiness level is 4.",
+        "predicted_score": 4.0,
+        "true_score": 9.0
+      },
+      {
+        "no": 99,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 7.0
+      },
+      {
+        "no": 100,
+        "generated": "The predicted readiness level is 3.",
+        "predicted_score": 3.0,
+        "true_score": 1.0
+      }
+    ]
+  }
+}
